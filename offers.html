@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Special Offers | Bean Boutique</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Bean Boutique<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html">Coffee</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html" class="active">Offers</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="offers-hero">
+        <div class="offers-hero-content">
+            <p>GOOD COFFEE, BETTER VALUE</p>
+            <h1>Something Special<br>For Coffee Lovers</h1>
+            <p>Take a look at our latest offers and coffee subscriptions.</p>
+            <a href="#offers" class="btn">See Our Offers</a>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="offers-intro">
+        <p class="small-heading">A LITTLE SOMETHING FOR YOU</p>
+        <h2>Our Latest Offers</h2>
+
+        <p>
+            Whether you are trying something new or stocking up
+            on your favourite beans, we have a few good deals
+            waiting for you.
+        </p>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers-section" id="offers">
+
+        <h2>Available Deals</h2>
+
+        <div class="offers-container">
+
+            <div class="offer-card">
+                <img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600"
+                    alt="Freshly prepared coffee">
+
+                <div class="offer-info">
+                    <p class="offer-label">NEW CUSTOMERS</p>
+                    <h3>First Order Discount</h3>
+
+                    <p>
+                        New to Bean Boutique? Enjoy a little
+                        discount on your first coffee order.
+                    </p>
+
+                    <h3 class="offer-price">10% OFF</h3>
+
+                    <a href="coffee.html" class="btn">Shop Coffee</a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <img
+                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600"
+                    alt="Coffee beans and coffee equipment">
+
+                <div class="offer-info">
+                    <p class="offer-label">GOOD COMBINATION</p>
+                    <h3>Coffee Lover Bundle</h3>
+
+                    <p>
+                        Get your favourite coffee beans together
+                        with selected brewing equipment.
+                    </p>
+
+                    <h3 class="offer-price">Bundle Deal</h3>
+
+                    <a href="equipment.html" class="btn">
+                        Explore Equipment
+                    </a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <img
+                    src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600"
+                    alt="A cup of freshly brewed coffee">
+
+                <div class="offer-info">
+                    <p class="offer-label">FOR REGULAR CUSTOMERS</p>
+                    <h3>Monthly Coffee Club</h3>
+
+                    <p>
+                        Receive a selection of coffee beans
+                        and discover different flavours every month.
+                    </p>
+
+                    <h3 class="offer-price">Monthly Plans</h3>
+
+                    <a href="#subscription" class="btn">Join the Club</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Subscription Plans -->
+    <section class="subscription-section" id="subscription">
+
+        <div class="subscription-heading">
+            <p class="small-heading">MAKE COFFEE PART OF YOUR ROUTINE</p>
+            <h2>Choose Your Coffee Plan</h2>
+
+            <p>
+                Find a plan that suits your coffee habits.
+                You can choose the one you like best.
+            </p>
+        </div>
+
+        <div class="plans-container">
+
+            <div class="plan-card">
+                <h3>Basic Plan</h3>
+                <h2>1 Bag / Month</h2>
+
+                <p>Perfect for occasional coffee drinkers.</p>
+
+                <ul>
+                    <li>One coffee selection every month</li>
+                    <li>Choice of selected coffee blends</li>
+                    <li>Monthly coffee updates</li>
+                </ul>
+
+                <a href="#register" class="btn">Choose Plan</a>
+            </div>
+
+            <div class="plan-card popular-plan">
+                <p class="popular-label">POPULAR CHOICE</p>
+                <h3>Regular Plan</h3>
+                <h2>2 Bags / Month</h2>
+
+                <p>For people who enjoy coffee every day.</p>
+
+                <ul>
+                    <li>Two coffee selections every month</li>
+                    <li>More coffee varieties to explore</li>
+                    <li>Special subscriber offers</li>
+                </ul>
+
+                <a href="#register" class="btn">Choose Plan</a>
+            </div>
+
+            <div class="plan-card">
+                <h3>Coffee Lover Plan</h3>
+                <h2>3 Bags / Month</h2>
+
+                <p>For those who simply love trying new coffee.</p>
+
+                <ul>
+                    <li>Three coffee selections every month</li>
+                    <li>Access to special coffee blends</li>
+                    <li>Early access to new products</li>
+                </ul>
+
+                <a href="#register" class="btn">Choose Plan</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="registration-section" id="register">
+
+        <h2>Join Our Coffee Club</h2>
+
+        <p>
+            Interested in a subscription?
+            Leave your details and choose your preferred plan.
+        </p>
+
+        <form id="subscriptionForm">
+
+            <label for="customerName">Full Name</label>
+
+            <input
+                type="text"
+                id="customerName"
+                name="customerName"
+                placeholder="Enter your name"
+                required>
+
+            <label for="customerEmail">Email Address</label>
+
+            <input
+                type="email"
+                id="customerEmail"
+                name="customerEmail"
+                placeholder="Enter your email"
+                required>
+
+            <label for="subscriptionPlan">Choose Your Plan</label>
+
+            <select id="subscriptionPlan" name="subscriptionPlan" required>
+
+                <option value="">Select a plan</option>
+                <option value="Basic Plan">Basic Plan</option>
+                <option value="Regular Plan">Regular Plan</option>
+                <option value="Coffee Lover Plan">Coffee Lover Plan</option>
+
+            </select>
+
+            <button type="submit" class="btn">
+                Register Interest
+            </button>
+
+            <p id="subscriptionMessage" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Bean Boutique.</h2>
+
+        <p>Fresh Coffee, Better Moments.</p>
+
+        <p>
+            &copy; 2026 Bean Boutique.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

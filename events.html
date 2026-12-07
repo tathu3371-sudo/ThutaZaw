@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Workshops | Bean Boutique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Bean Boutique<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html">Coffee</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Events & Workshops</h2>
+            <p>Learn, Experience and Enjoy the World of Coffee.</p>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="about">
+        <h2>Join Our Coffee Community</h2>
+
+        <p>
+            Discover new coffee flavours, learn professional
+            brewing techniques and meet other coffee lovers
+            through our exciting workshops and events.
+        </p>
+    </section>
+
+    <!-- Events -->
+    <section class="featured">
+        <h2>Upcoming Events</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Coffee Tasting Workshop</h3>
+                <p><strong>Date:</strong> 15 December 2026</p>
+                <p><strong>Time:</strong> 10:00 AM - 12:00 PM</p>
+                <p>
+                    Explore different coffee flavours,
+                    aromas and origins.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Home Brewing Class</h3>
+                <p><strong>Date:</strong> 20 December 2026</p>
+                <p><strong>Time:</strong> 2:00 PM - 4:00 PM</p>
+                <p>
+                    Learn how to prepare delicious coffee
+                    using different brewing methods.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Latte Art Workshop</h3>
+                <p><strong>Date:</strong> 27 December 2026</p>
+                <p><strong>Time:</strong> 1:00 PM - 3:00 PM</p>
+                <p>
+                    Learn the basic techniques of creating
+                    beautiful latte art.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="about">
+
+        <h2>Event Registration</h2>
+
+        <p>Register your interest in our upcoming workshops.</p>
+
+        <form id="eventForm">
+
+            <label for="name">Full Name</label><br>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+            <br><br>
+
+            <label for="email">Email Address</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="event">Choose an Event</label><br>
+
+            <select id="event" name="event" required>
+                <option value="">Select an event</option>
+                <option value="Coffee Tasting Workshop">
+                    Coffee Tasting Workshop
+                </option>
+                <option value="Home Brewing Class">
+                    Home Brewing Class
+                </option>
+                <option value="Latte Art Workshop">
+                    Latte Art Workshop
+                </option>
+            </select>
+
+            <br><br>
+
+            <button type="submit" class="btn">
+                Register Now
+            </button>
+
+            <p id="formMessage" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Bean Boutique Coffee Shop.</p>
+        <p>Fresh Coffee. Beautiful Moments.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

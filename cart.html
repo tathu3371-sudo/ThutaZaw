@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Bean Boutique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Bean Boutique<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html">Coffee</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Your Shopping Cart</h2>
+            <p>Review your coffee and equipment selections.</p>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>Shopping Basket</h2>
+        <p>Check your selected products before placing an order.</p>
+    </section>
+
+    <section class="featured">
+        <h2>Your Items</h2>
+
+        <div class="card-container" id="cartItems">
+
+            <div class="card">
+                <h3>Shopping Cart Is Empty</h3>
+                <p>You have not added any products yet.</p>
+                <a href="coffee.html" class="btn">Explore Coffee</a>
+            </div>
+
+        </div>
+
+        <div class="about">
+            <h2>Order Summary</h2>
+
+            <p>Subtotal: $<span id="subtotal">0.00</span></p>
+            <p>Delivery: $<span id="delivery">0.00</span></p>
+
+            <h3>Total: $<span id="total">0.00</span></h3>
+
+            <button type="button" class="btn" id="checkoutButton">
+                Proceed to Checkout
+            </button>
+
+            <p id="cartMessage" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>Continue Shopping</h2>
+        <p>Discover more products from Bean Boutique.</p>
+
+        <a href="coffee.html" class="btn">Coffee Selection</a>
+        <a href="equipment.html" class="btn">Brewing Equipment</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bean Boutique Coffee Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
